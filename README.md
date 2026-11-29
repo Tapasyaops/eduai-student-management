@@ -25,10 +25,9 @@ The project aims to make academic management more accessible, organized, and int
 - 📅 Attendance tracking and percentage calculation
 - 📝 Marks and academic performance analysis
 - 🗓️ Timetable management
-- 👤 Student profile management
 - 🤖 AI-powered academic assistant
 - 📚 Personalized study-plan generation
-- 📢 Notices and announcements
+
 
 ### 👨‍💼 Admin Portal
 
@@ -55,12 +54,10 @@ The project aims to make academic management more accessible, organized, and int
 | ------------ | ------------------------------ |
 | React        | Frontend user interface        |
 | TypeScript   | Type safety                    |
-| Tailwind CSS | Styling and responsive design  |
 | Node.js      | Backend runtime                |
 | Express.js   | REST API                       |
 | MongoDB      | Database                       |
 | Mongoose     | Database modeling              |
-| JWT          | Authentication                 |
 | OpenAI API   | AI-powered academic assistance |
 | Recharts     | Data visualization             |
 | Git & GitHub | Version control                |
@@ -133,11 +130,10 @@ Install the following before running the project:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/eduai-student-management.git
+git clone https://github.com/Tapasyaops/eduai-student-management.git
 cd eduai-student-management
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username and adjust the repository name if necessary.
 
 ### 2. Set Up the Frontend
 
@@ -155,7 +151,7 @@ Once the backend has been created:
 
 ```bash
 cd backend
-npm install
+npm run dev 
 ```
 
 Create a `.env` file using `.env.example` as a reference and configure the required environment variables.
@@ -191,13 +187,11 @@ These are example variable names. Configure them to match your implementation.
 - Build academic analytics and charts
 - Integrate the AI academic assistant
 - Develop the admin dashboard
-- Test application functionality and security
+- Test application functionality 
 - Deploy the application
 
 ## 🔐 Security Considerations
 
-- Secure authentication and role-based authorization
-- Password hashing and input validation
 - Protected API endpoints
 - Environment-based secret management
 - Restricted database access
@@ -211,6 +205,7 @@ These are example variable names. Configure them to match your implementation.
 - Assignment management
 - AI-generated quizzes
 - Career guidance
+- Security 
 - Notifications and reminders
 - Mobile application
 

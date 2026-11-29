@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  /* EduAI Theme */
+
+  --cosmic-latte: #fff8e7;
+  --cream: #f6ebd8;
+  --soft-cream: #fffaf0;
+
+  --mocha: #a48374;
+  --mocha-light: #d8c3a5;
+  --mocha-dark: #493628;
+
+  --burgundy: #641b2e;
+  --burgundy-dark: #48111f;
+  --burgundy-light: #8b3a4f;
+
+  --dusty-rose: #e8ccd2;
+
+  --text-primary: #493628;
+  --text-secondary: #806a5a;
+
+  --border-color: #e4d4bd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", sans-serif;
+
+  background: var(--cosmic-latte);
+  color: var(--text-primary);
+
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}

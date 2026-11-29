@@ -1,3 +1,10 @@
+# Team Details
+
+**Group Number: 1** 
+
+| Tapasya | 590022971 |
+| Rashi Sharma | 590021816 |
+
 # 🎓 EduAI — AI-Powered Student Management System
 
 An AI-powered student management platform designed to simplify academic tracking, improve student productivity, and provide personalized learning assistance.

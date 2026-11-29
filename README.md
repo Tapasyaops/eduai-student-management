@@ -15,7 +15,7 @@ EduAI is a full-stack web application that brings student management and AI-powe
 
 The project aims to make academic management more accessible, organized, and intelligent through a clean user interface and AI-assisted learning tools.
 
-> **Project Status:** 🚧 In Development
+> **Project Status:** 🚧 Done for now , Future Enhancements
 
 ## ✨ Features
 
